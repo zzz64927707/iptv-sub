@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14 21:42:46",
- "elapsed_sec": 151.9,
+ "updated": "2026-12-15 00:31:59",
+ "elapsed_sec": 169.2,
  "channels": 47,
  "streams": 86,
  "probed": 2583,
- "alive": 539,
- "aac": 311,
+ "alive": 455,
+ "aac": 250,
  "dropped_channels": [
   "香港卫视",
   "北京卫视",
@@ -65,44 +65,44 @@
   "CCTV-1": [
    {
     "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-    "ttfb": 0.07,
-    "kbps": 68508,
+    "ttfb": 0.23,
+    "kbps": 18030,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 348,
+    "ttfb": 0.52,
+    "kbps": 449,
     "video": true,
     "audio": "aac"
    },
    {
-    "url": "http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.56,
-    "kbps": 5953,
+    "url": "https://liveplay-srs.voc.com.cn/hls/tv/168_e04f1e.m3u8",
+    "ttfb": 1.05,
+    "kbps": 81,
     "video": true,
     "audio": "aac"
    }
   ],
   "CCTV-2": [
    {
-    "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 442,
+    "url": "http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "ttfb": 2.17,
+    "kbps": 1193,
     "video": true,
     "audio": "aac"
    },
    {
-    "url": "http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.56,
-    "kbps": 3759,
-    "video": true,
-    "audio": "aac"
+    "url": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "ttfb": 0.52,
+    "kbps": 136,
+    "video": null,
+    "audio": null
    },
    {
     "url": "http://107.150.60.122/live/cctv2hd.m3u8",
-    "ttfb": 0.07811689376831055,
+    "ttfb": 0.22861647605895996,
     "kbps": null,
     "video": null,
     "audio": null
@@ -111,15 +111,15 @@
   "CCTV-3": [
    {
     "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-    "ttfb": 0.06,
-    "kbps": 74377,
+    "ttfb": 0.23,
+    "kbps": 14183,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.47,
-    "kbps": 720,
+    "ttfb": 0.51,
+    "kbps": 139,
     "video": true,
     "audio": "aac"
    }
@@ -127,14 +127,14 @@
   "CCTV-4": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 593,
+    "ttfb": 0.54,
+    "kbps": 245,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://107.150.60.122/live/cctv4hd.m3u8",
-    "ttfb": 0.06782102584838867,
+    "ttfb": 0.22801470756530762,
     "kbps": null,
     "video": null,
     "audio": null
@@ -143,15 +143,15 @@
   "CCTV-5": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.49,
-    "kbps": 456,
+    "ttfb": 0.51,
+    "kbps": 181,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://gmxw.7766.org:808/hls/93/index.m3u8",
-    "ttfb": 3.4,
-    "kbps": 33,
+    "ttfb": 2.53,
+    "kbps": 300,
     "video": true,
     "audio": "mp2"
    }
@@ -159,23 +159,23 @@
   "CCTV-5+": [
    {
     "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-    "ttfb": 0.45,
-    "kbps": 6008,
-    "video": true,
-    "audio": "other"
+    "ttfb": 1.4168388843536377,
+    "kbps": null,
+    "video": null,
+    "audio": null
    }
   ],
   "CCTV-6": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.47,
-    "kbps": 367,
-    "video": true,
-    "audio": "aac"
+    "ttfb": 0.52,
+    "kbps": 196,
+    "video": null,
+    "audio": null
    },
    {
     "url": "http://198.204.228.26/live/cctv6hd.m3u8",
-    "ttfb": 0.07115888595581055,
+    "ttfb": 0.22742748260498047,
     "kbps": null,
     "video": null,
     "audio": null
@@ -184,14 +184,14 @@
   "CCTV-7": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.47,
-    "kbps": 536,
+    "ttfb": 0.53,
+    "kbps": 272,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
-    "ttfb": 0.12074542045593262,
+    "ttfb": 0.3458583354949951,
     "kbps": null,
     "video": null,
     "audio": null
@@ -200,8 +200,8 @@
   "CCTV-8": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 517,
+    "ttfb": 1.55,
+    "kbps": 420,
     "video": true,
     "audio": "aac"
    }
@@ -209,21 +209,21 @@
   "CCTV-9": [
    {
     "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-    "ttfb": 0.06,
-    "kbps": 53530,
+    "ttfb": 0.23,
+    "kbps": 21931,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 320,
-    "video": true,
-    "audio": "aac"
+    "ttfb": 0.53,
+    "kbps": 85,
+    "video": null,
+    "audio": null
    },
    {
     "url": "https://xykt-fix.github.io/Y77.m3u8",
-    "ttfb": 0.14661836624145508,
+    "ttfb": 0.10779786109924316,
     "kbps": null,
     "video": null,
     "audio": null
@@ -232,14 +232,14 @@
   "CCTV-10": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.47,
-    "kbps": 376,
+    "ttfb": 0.75,
+    "kbps": 219,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "ttfb": 0.06588530540466309,
+    "ttfb": 0.22780323028564453,
     "kbps": null,
     "video": null,
     "audio": null
@@ -248,14 +248,14 @@
   "CCTV-11": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.49,
-    "kbps": 567,
+    "ttfb": 1.59,
+    "kbps": 319,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-    "ttfb": 0.07294058799743652,
+    "ttfb": 0.22767162322998047,
     "kbps": null,
     "video": null,
     "audio": null
@@ -264,15 +264,15 @@
   "CCTV-12": [
    {
     "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-    "ttfb": 0.07,
-    "kbps": 56054,
+    "ttfb": 0.23,
+    "kbps": 12382,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 1.24,
-    "kbps": 391,
+    "ttfb": 0.51,
+    "kbps": 286,
     "video": true,
     "audio": "aac"
    }
@@ -280,15 +280,15 @@
   "CCTV-13": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 551,
+    "ttfb": 0.5,
+    "kbps": 472,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-    "ttfb": 1.02,
-    "kbps": 6175,
+    "ttfb": 1.35,
+    "kbps": 5459,
     "video": true,
     "audio": "aac"
    }
@@ -296,14 +296,14 @@
   "CCTV-14": [
    {
     "url": "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 2.32,
-    "kbps": 540,
-    "video": true,
-    "audio": "aac"
+    "ttfb": 1.5,
+    "kbps": 137,
+    "video": null,
+    "audio": null
    },
    {
     "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
-    "ttfb": 0.06336236000061035,
+    "ttfb": 0.2285165786743164,
     "kbps": null,
     "video": null,
     "audio": null
@@ -311,23 +311,23 @@
   ],
   "CCTV-15": [
    {
-    "url": "http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 510,
+    "url": "http://222.169.85.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "ttfb": 0.57,
+    "kbps": 504,
     "video": true,
     "audio": "aac"
    },
    {
-    "url": "http://222.169.85.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.51,
-    "kbps": 4824,
-    "video": true,
-    "audio": "aac"
+    "url": "http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "ttfb": 0.54,
+    "kbps": 146,
+    "video": null,
+    "audio": null
    },
    {
     "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
-    "ttfb": 2.63,
-    "kbps": 85,
+    "ttfb": 0.36,
+    "kbps": 497,
     "video": true,
     "audio": "mp2"
    }
@@ -335,7 +335,7 @@
   "CCTV-16": [
    {
     "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
-    "ttfb": 1.358621597290039,
+    "ttfb": 1.4184324741363525,
     "kbps": null,
     "video": null,
     "audio": null
@@ -344,45 +344,45 @@
   "CCTV-17": [
    {
     "url": "http://222.169.85.8:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.55,
-    "kbps": 3904,
+    "ttfb": 1.45,
+    "kbps": 2160,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 1.16,
-    "kbps": 905,
+    "ttfb": 1.0,
+    "kbps": 1049,
     "video": null,
     "audio": null
    },
    {
     "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 1.23,
-    "kbps": 850,
+    "ttfb": 1.02,
+    "kbps": 1031,
     "video": null,
     "audio": null
    }
   ],
   "CGTN": [
    {
-    "url": "https://0472.org/hls/cgtn.m3u8",
-    "ttfb": 0.16,
-    "kbps": 6835,
-    "video": true,
-    "audio": "aac"
-   },
-   {
     "url": "https://0472.org/hls/cgtnx.m3u8",
-    "ttfb": 0.18,
-    "kbps": 39899,
+    "ttfb": 0.09,
+    "kbps": 20230,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://0472.org/hls/cgtnd.m3u8",
-    "ttfb": 0.21,
-    "kbps": 36898,
+    "ttfb": 0.14,
+    "kbps": 13956,
+    "video": true,
+    "audio": "aac"
+   },
+   {
+    "url": "https://0472.org/hls/cgtn.m3u8",
+    "ttfb": 0.17,
+    "kbps": 13939,
     "video": true,
     "audio": "aac"
    }
@@ -391,14 +391,14 @@
    {
     "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
     "ttfb": 0.49,
-    "kbps": 2439,
+    "kbps": 2390,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-    "ttfb": 0.71,
-    "kbps": 2492,
+    "ttfb": 0.7,
+    "kbps": 2526,
     "video": true,
     "audio": "aac"
    }
@@ -406,22 +406,22 @@
   "内蒙古卫视": [
    {
     "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-    "ttfb": 1.26,
-    "kbps": 7249,
+    "ttfb": 1.33,
+    "kbps": 8171,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.18,
-    "kbps": 5910,
+    "ttfb": 0.14,
+    "kbps": 7356,
     "video": null,
     "audio": null
    },
    {
     "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.25,
-    "kbps": 4200,
+    "ttfb": 0.15,
+    "kbps": 6952,
     "video": null,
     "audio": null
    }
@@ -429,24 +429,24 @@
   "吉林卫视": [
    {
     "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 0.48,
-    "kbps": 2982,
+    "ttfb": 0.59,
+    "kbps": 3219,
     "video": true,
     "audio": "mp2"
    }
   ],
   "四川卫视": [
    {
-    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.19,
-    "kbps": 5550,
+    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ttfb": 0.13,
+    "kbps": 8025,
     "video": null,
     "audio": null
    },
    {
-    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.23,
-    "kbps": 4526,
+    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ttfb": 0.14,
+    "kbps": 7756,
     "video": null,
     "audio": null
    }
@@ -454,22 +454,22 @@
   "宁夏卫视": [
    {
     "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.24,
-    "kbps": 4444,
-    "video": null,
-    "audio": null
-   },
-   {
-    "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.25,
-    "kbps": 4115,
+    "ttfb": 0.12,
+    "kbps": 8665,
     "video": null,
     "audio": null
    },
    {
     "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.32,
-    "kbps": 3261,
+    "ttfb": 0.12,
+    "kbps": 8528,
+    "video": null,
+    "audio": null
+   },
+   {
+    "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ttfb": 0.13,
+    "kbps": 7786,
     "video": null,
     "audio": null
    }
@@ -477,22 +477,22 @@
   "山西卫视": [
    {
     "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-    "ttfb": 0.79,
-    "kbps": 1639,
+    "ttfb": 0.51,
+    "kbps": 2587,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.3,
-    "kbps": 3514,
+    "ttfb": 0.13,
+    "kbps": 7987,
     "video": null,
     "audio": null
    },
    {
     "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.5,
-    "kbps": 2079,
+    "ttfb": 0.15,
+    "kbps": 6953,
     "video": null,
     "audio": null
    }
@@ -500,31 +500,31 @@
   "广东卫视": [
    {
     "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
-    "ttfb": 0.47,
-    "kbps": 2234,
+    "ttfb": 0.15,
+    "kbps": 6808,
     "video": null,
     "audio": null
    }
   ],
   "延边卫视": [
    {
-    "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-    "ttfb": 0.45,
-    "kbps": 4236,
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+    "ttfb": 0.72,
+    "kbps": 1683,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
-    "ttfb": 1.39,
-    "kbps": 643,
+    "ttfb": 0.84,
+    "kbps": 21220,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
-    "ttfb": 1.58,
-    "kbps": 2272,
+    "ttfb": 0.96,
+    "kbps": 1102,
     "video": true,
     "audio": "aac"
    }
@@ -532,8 +532,8 @@
   "新疆卫视": [
    {
     "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.33,
-    "kbps": 3173,
+    "ttfb": 0.12,
+    "kbps": 8702,
     "video": null,
     "audio": null
    }
@@ -541,8 +541,8 @@
   "江苏卫视": [
    {
     "url": "http://8.138.7.223/tv/jsws4k.php",
-    "ttfb": 1.74,
-    "kbps": 139,
+    "ttfb": 1.6,
+    "kbps": 356,
     "video": null,
     "audio": null
    }
@@ -550,8 +550,8 @@
   "江西卫视": [
    {
     "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.18,
-    "kbps": 5959,
+    "ttfb": 0.15,
+    "kbps": 7226,
     "video": null,
     "audio": null
    }
@@ -559,15 +559,15 @@
   "河北卫视": [
    {
     "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
-    "ttfb": 1.11,
-    "kbps": 3704,
+    "ttfb": 0.71,
+    "kbps": 5418,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-    "ttfb": 1.35,
-    "kbps": 5325,
+    "ttfb": 1.98,
+    "kbps": 8477,
     "video": true,
     "audio": "aac"
    }
@@ -575,22 +575,22 @@
   "浙江卫视": [
    {
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-    "ttfb": 0.58,
-    "kbps": 6845,
-    "video": true,
-    "audio": "aac"
-   },
-   {
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-    "ttfb": 0.61,
-    "kbps": 6944,
+    "ttfb": 0.42,
+    "kbps": 6487,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-    "ttfb": 0.61,
-    "kbps": 3774,
+    "ttfb": 0.47,
+    "kbps": 3274,
+    "video": true,
+    "audio": "aac"
+   },
+   {
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "ttfb": 0.66,
+    "kbps": 6109,
     "video": true,
     "audio": "aac"
    }
@@ -599,30 +599,30 @@
    {
     "url": "http://8.138.7.223/tv/hxws.m3u8",
     "ttfb": 0.43,
-    "kbps": 1879,
+    "kbps": 40,
     "video": null,
     "audio": null
    }
   ],
   "湖南卫视": [
    {
-    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
-    "ttfb": 0.6,
-    "kbps": 46369,
+    "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+    "ttfb": 0.7,
+    "kbps": 16275,
     "video": true,
     "audio": "aac"
    },
    {
-    "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-    "ttfb": 1.12,
-    "kbps": 1915,
+    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
+    "ttfb": 0.74,
+    "kbps": 46109,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://8.138.7.223/tv/api.php?id=hnws4k",
-    "ttfb": 9.94,
-    "kbps": 105,
+    "ttfb": 5.45,
+    "kbps": 192,
     "video": null,
     "audio": null
    }
@@ -630,8 +630,8 @@
   "西藏卫视": [
    {
     "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.22,
-    "kbps": 4798,
+    "ttfb": 0.15,
+    "kbps": 7217,
     "video": null,
     "audio": null
    }
@@ -639,8 +639,8 @@
   "贵州卫视": [
    {
     "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.23,
-    "kbps": 4522,
+    "ttfb": 0.13,
+    "kbps": 8378,
     "video": null,
     "audio": null
    }
@@ -648,8 +648,8 @@
   "辽宁卫视": [
    {
     "url": "http://61.136.172.236:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "ttfb": 1.59,
-    "kbps": 270,
+    "ttfb": 0.43,
+    "kbps": 84,
     "video": null,
     "audio": null
    }
@@ -657,8 +657,8 @@
   "陕西卫视": [
    {
     "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.26,
-    "kbps": 3961,
+    "ttfb": 0.12,
+    "kbps": 8524,
     "video": null,
     "audio": null
    }
@@ -675,8 +675,8 @@
   "CCTV怀旧剧场": [
    {
     "url": "https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.16,
-    "kbps": 6719,
+    "ttfb": 0.12,
+    "kbps": 8499,
     "video": null,
     "audio": null
    }
@@ -684,8 +684,8 @@
   "CCTV文化精品": [
    {
     "url": "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.37,
-    "kbps": 2864,
+    "ttfb": 0.16,
+    "kbps": 6716,
     "video": null,
     "audio": null
    }
@@ -693,8 +693,8 @@
   "CCTV第一剧场": [
    {
     "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ttfb": 0.23,
-    "kbps": 4561,
+    "ttfb": 0.27,
+    "kbps": 3859,
     "video": null,
     "audio": null
    }
@@ -702,15 +702,15 @@
   "东莞新闻综合": [
    {
     "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
-    "ttfb": 3.27,
-    "kbps": 2170,
+    "ttfb": 1.66,
+    "kbps": 3784,
     "video": true,
     "audio": "aac"
    },
    {
     "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
-    "ttfb": 1.63,
-    "kbps": 645,
+    "ttfb": 1.09,
+    "kbps": 960,
     "video": true,
     "audio": null
    }
@@ -718,8 +718,8 @@
   "凤凰资讯": [
    {
     "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
-    "ttfb": 1.02,
-    "kbps": 1029,
+    "ttfb": 0.89,
+    "kbps": 1177,
     "video": true,
     "audio": null
    }
@@ -727,8 +727,8 @@
   "甘孜综合": [
    {
     "url": "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8",
-    "ttfb": 2.53,
-    "kbps": 6163,
+    "ttfb": 2.11,
+    "kbps": 8431,
     "video": true,
     "audio": "aac"
    },
